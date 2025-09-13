@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+        
+<div class="profile">
+  <h3 id="UserName"></h3>
+    <p>Set your daily water goal and track your progress. Stay healthy and motivated!</p>
+</div>
+
+<div class="popup" id="goalPopup" style="display:none; position:absolute; left:50%; top:20px; transform:translateX(-50%); z-index:10;">
+    <div class="popup-content">
+        <div class="tick-icon" style="font-size:2.5rem; color:#32b925; text-align:center;">&#10004;</div>
+        <p class="popup-message" style="font-size:1.2rem; color:#37a6bf; text-align:center; font-weight:bold;">Congratulations! You have fulfilled your daily water goal!</p>
+    </div>
+</div>
+
+<div class="user-Goals">
+        <select name="unit" id="unitType">
+                <option value="litre">Litre</option>
+                <option value="Glass">Glass</option>
+        </select><br>
+        <label for="GoalPerDay">Goal per day</label> <br>
+        <input type="number" id="GoalPerDay" max="10" min="3"><br>
+        <button id="addGoal" type="button">Add</button>
+</div>
+<div class="progressive-bar">
+    <div id="progressBar" style="background:#37a6bf; height:30px; width:0%; border-radius:10px; transition:width 0.5s;"></div>
+    <div id="progressText" style="text-align:center; margin-top:5px; color:#37a6bf; font-weight:bold;"></div>
+</div>
+</div>
+ <script src="script.js"></script>
+</body>
+</html>

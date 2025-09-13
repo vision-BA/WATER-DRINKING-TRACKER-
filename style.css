@@ -1,0 +1,205 @@
+/* Popup for goal completion */
+/* Popup above user-Goals, same width/height */
+.popup {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 400px;
+    height: 100%;
+    z-index: 10;
+}
+.popup-content {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(55,166,191,0.2);
+    padding: 24px 32px;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tick-icon {
+    font-size: 2.5rem;
+    color: #32b925;
+    margin-bottom: 8px;
+}
+.popup-message {
+    font-size: 1.2rem;
+    color: #37a6bf;
+    font-weight: bold;
+    margin-top: 8px;
+}
+#progressBar {
+    background: #37a6bf;
+    height: 30px;
+    width: 0%;
+    border-radius: 10px;
+    transition: width 0.5s;
+}
+#progressText {
+    text-align: center;
+    margin-top: 5px;
+    color: #37a6bf;
+    font-weight: bold;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ form{
+    position: relative;
+    top: 100px;
+    margin: auto;
+    background-color: #e3e4e4;
+    width: 400px;
+    border-radius: 10px ;
+    height: max-content;
+    color: #37a6bf;
+    
+}
+form .middle-avatar{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 3.5rem;
+    animation-name: dance;
+    animation: dance 5s ease 0ms infinite;
+}
+@keyframes dance{
+    0%{
+        transform: scaleY(-40px);
+    }
+    50%{
+        transform: scaleY(40px);
+    }
+    100%{
+        transform: scale(1.18);
+    }
+}
+input[type=text],
+input[type=password],
+input[type=submit]{
+    width:93%;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+}
+label{
+    padding: 10px;
+}
+form button{
+    color: #000000;
+    background-color:#37a6bf ;
+    width: 93%;
+     width:93%;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background 2s ease-in-out;
+}
+form button:hover{
+    background-color: #32b925;
+}
+
+.container{
+    position: relative;
+    top: 100px;
+    display: flex;
+    justify-content: space-between;
+    margin:  80px;
+    background-color:#d3d6d6 ;
+    height: 200px;
+    border-radius: 10px;
+    padding:  20px;
+}
+.container .profile{
+    background-color:#ffffff;
+    color: #37a6bf;
+    width: 400px;
+    height: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: -12px 0px rgba(55, 166, 191,0.9);
+
+}
+.container .profile h3{
+    color: #37a6bf;
+    padding: 12px;
+    font-size: large;
+}
+.container .user-Goals{
+    background-color:#ffffff;
+    color:#37a6bf ;
+    width: 400px;;
+    height: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: -12px 0px rgba(55, 166, 191,0.9);
+  
+}
+.container .user-Goals select{
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background-color: #37a6bf;
+    border-radius: 10px;
+    transition: background 1s ease-in;
+    cursor: pointer;
+    color: #ffffff;
+}
+.container .user-Goals select:hover{
+    background-color: #0d850d;
+    border: none;
+}
+.container .user-Goals label{
+    font-size: medium;
+    text-transform: capitalize;
+}
+.container .user-Goals input[type=number]{
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color:#d3d6d6 ;
+    
+}
+.container .user-Goals input[type=number]:hover{
+    border: none;
+    border-radius: 10px;
+    
+}
+.container .user-Goals button{
+    width: 100%;
+    padding: 8px;
+    margin-top: 12px;
+    border: none;
+    background-color: #0d850d;
+    border-radius: 10px;
+    transition: background 1s ease-in;
+    cursor: pointer;
+    color: #ffffff;
+}
+.container .user-Goals button:hover{
+    background-color: #37a6bf;
+}
+.container .progressive-bar{
+    background-color:#ffffff;
+    color: #37a6bf;
+    width: 400px;
+    height: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: -12px 0px rgba(55, 166, 191,0.9);
+    
+}
