@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', function() {
 			const password = document.getElementById('password').value;
 			const passwordHint = document.getElementById('passwordHint');
 			let error = '';
+			//password and username validation codes
 			try {
 				if (!username || !password) {
 					error = 'Please fill in all fields.';
@@ -21,6 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
 				// Store username for main.html
 				localStorage.setItem('username', username);
 				window.location.href = 'main.html';
+				//messages to handle error if occured
 			} catch (e) {
 				if (passwordHint) {
 					passwordHint.textContent = error || 'Error occurred. Please try again.';
@@ -86,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function() {
 			}
 		});
 	}
-
+//tracking the increase of bar when user clicks 
 	function updateProgressBar() {
 		if (progressBar && progressText) {
 			const percent = Math.round((currentProgress / goalPerDay) * 100);
@@ -107,3 +109,4 @@ document.addEventListener('DOMContentLoaded', function() {
   
 
   
+
